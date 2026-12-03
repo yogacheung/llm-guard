@@ -423,6 +423,18 @@ _default_detect_secrets_config = {
             "name": "ZigbeeDetector",
             "path": _custom_plugins_path + "/zigbee.py",
         },
+        {
+            "name": "LoRaWANDetector",
+            "path": _custom_plugins_path + "/lorawan.py",
+        },
+        {
+            "name": "RTSPOnvifDetector",
+            "path": _custom_plugins_path + "/rtsp_onvif.py",
+        },
+        {
+            "name": "HomeAssistantESPHomeDetector",
+            "path": _custom_plugins_path + "/homeassistant_esphome.py",
+        },
         {"name": "Base64HighEntropyString", "limit": 4.5},
         {"name": "HexHighEntropyString", "limit": 3.0},
     ]
